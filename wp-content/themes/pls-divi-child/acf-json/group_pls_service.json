@@ -1,0 +1,50 @@
+{
+  "key": "group_pls_service",
+  "title": "PLS: Leistung",
+  "fields": [
+    {
+      "key": "field_pls_service_short",
+      "label": "Kurzbeschreibung",
+      "name": "pls_service_short",
+      "type": "textarea",
+      "instructions": "Kurzer Teaser für Karten/Übersichten.",
+      "required": 0,
+      "wrapper": { "width": "50" },
+      "new_lines": ""
+    },
+    {
+      "key": "field_pls_service_icon",
+      "label": "Icon (CSS Klasse oder Name)",
+      "name": "pls_service_icon",
+      "type": "text",
+      "instructions": "z.B. \"et-pb-icon\" / \"fa-solid fa-wrench\" oder ein interner Icon-Name.",
+      "required": 0,
+      "wrapper": { "width": "25" },
+      "default_value": ""
+    },
+    {
+      "key": "field_pls_service_cta",
+      "label": "CTA Link",
+      "name": "pls_service_cta",
+      "type": "link",
+      "instructions": "Optionaler Link für Buttons (z.B. Anfrage/Kontakt).",
+      "required": 0,
+      "wrapper": { "width": "25" },
+      "return_format": "array"
+    }
+  ],
+  "location": [
+    [
+      { "param": "post_type", "operator": "==", "value": "service" }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "",
+  "show_in_rest": 0
+}

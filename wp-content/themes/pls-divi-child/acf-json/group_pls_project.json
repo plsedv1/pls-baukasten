@@ -1,0 +1,82 @@
+{
+  "key": "group_pls_project",
+  "title": "PLS: Referenz",
+  "fields": [
+    {
+      "key": "field_pls_project_client",
+      "label": "Kunde",
+      "name": "pls_project_client",
+      "type": "text",
+      "instructions": "Name des Kunden/Projekts.",
+      "required": 0,
+      "wrapper": { "width": "50" },
+      "default_value": ""
+    },
+    {
+      "key": "field_pls_project_industry",
+      "label": "Branche",
+      "name": "pls_project_industry",
+      "type": "text",
+      "instructions": "z.B. Handwerk, Pflege, Gastronomie …",
+      "required": 0,
+      "wrapper": { "width": "25" },
+      "default_value": ""
+    },
+    {
+      "key": "field_pls_project_year",
+      "label": "Jahr / Zeitraum",
+      "name": "pls_project_year",
+      "type": "text",
+      "instructions": "z.B. 2026 oder 2025–2026",
+      "required": 0,
+      "wrapper": { "width": "25" },
+      "default_value": ""
+    },
+    {
+      "key": "field_pls_project_url",
+      "label": "Projekt-URL",
+      "name": "pls_project_url",
+      "type": "url",
+      "instructions": "Optional: Link zur Website / Case Study.",
+      "required": 0,
+      "wrapper": { "width": "50" },
+      "default_value": ""
+    },
+    {
+      "key": "field_pls_project_highlights",
+      "label": "Highlights",
+      "name": "pls_project_highlights",
+      "type": "repeater",
+      "instructions": "Kurze Stichpunkte, die du in Case-Study-Sections anzeigen kannst.",
+      "required": 0,
+      "wrapper": { "width": "50" },
+      "min": 0,
+      "max": 0,
+      "layout": "table",
+      "button_label": "Highlight hinzufügen",
+      "sub_fields": [
+        {
+          "key": "field_pls_project_highlight_text",
+          "label": "Text",
+          "name": "text",
+          "type": "text",
+          "required": 0
+        }
+      ]
+    }
+  ],
+  "location": [
+    [
+      { "param": "post_type", "operator": "==", "value": "project" }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "",
+  "show_in_rest": 0
+}

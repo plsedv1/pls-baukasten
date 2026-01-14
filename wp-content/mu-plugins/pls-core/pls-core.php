@@ -10,6 +10,7 @@ foreach ([
   __DIR__ . '/inc/security.php',
   __DIR__ . '/inc/performance.php',
   __DIR__ . '/inc/editor.php',
+ __DIR__ . '/inc/acf.php',
   __DIR__ . '/inc/helpers.php',
   __DIR__ . '/inc/cpt.php',
 ] as $file) {

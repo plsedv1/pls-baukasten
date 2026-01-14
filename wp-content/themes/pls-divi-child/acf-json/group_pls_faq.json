@@ -1,0 +1,31 @@
+{
+  "key": "group_pls_faq",
+  "title": "PLS: FAQ",
+  "fields": [
+    {
+      "key": "field_pls_faq_featured",
+      "label": "Hervorheben",
+      "name": "pls_faq_featured",
+      "type": "true_false",
+      "instructions": "Wenn aktiv, kann die FAQ in einer 'Top Fragen'-Section gezeigt werden.",
+      "required": 0,
+      "wrapper": { "width": "25" },
+      "default_value": 0,
+      "ui": 1
+    }
+  ],
+  "location": [
+    [
+      { "param": "post_type", "operator": "==", "value": "faq" }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "side",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "",
+  "show_in_rest": 0
+}
