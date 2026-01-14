@@ -1,0 +1,17 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Node / build artifacts (falls später genutzt)
+node_modules/
+dist/
+.build/
+
+# WordPress: Plugins bewusst nicht versionieren (optional)
+wp-content/plugins/*
+!wp-content/plugins/.gitkeep
