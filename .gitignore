@@ -15,3 +15,6 @@ dist/
 # WordPress: Plugins bewusst nicht versionieren (optional)
 wp-content/plugins/*
 !wp-content/plugins/.gitkeep
+
+# Customer overrides (pro Projekt individuell)
+wp-content/themes/pls-divi-child/assets/css/tokens.customer.css

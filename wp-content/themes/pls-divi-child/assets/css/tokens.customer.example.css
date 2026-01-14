@@ -1,0 +1,13 @@
+/* Kundenspezifische Overrides (Beispiel)
+   Kopiere diese Datei im Kundenprojekt zu:
+   tokens.customer.css
+*/
+
+:root{
+  --c-primary: #0b5cff;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+
+  /* Optional */
+  /* --c-bg: #ffffff; */
+  /* --c-text: #111111; */
+}
